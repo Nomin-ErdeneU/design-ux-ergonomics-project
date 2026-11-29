@@ -19,7 +19,7 @@ CornerCue is a design project for university students who work for hours on a la
 
 ## GitHub Projects
 
-- [CornerCue project board](https://github.com/Nomin-ErdeneU/design-ux-ergonomics-project/tree/main)
+- [CornerCue project board](https://github.com/users/Nomin-ErdeneU/projects/2/views/1)
 - The board shows the **Todo → In progress → Done** status of specific tasks and is also accessible to the instructor.
 
 ## Additional Documents
